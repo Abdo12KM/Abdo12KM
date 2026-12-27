@@ -226,15 +226,15 @@ The stack changes by problem; these are the tools I repeatedly use to ship and v
 <!--START_SECTION:waka-->
 
 ```txt
-From: 17 December 2026 - To: 24 December 2026
+From: 19 December 2026 - To: 26 December 2026
 
-Total Time: 4 hrs 8 mins
+Total Time: 46 mins
 
-TypeScript   2 hrs 22 mins         ██████████▓░░░░░░░░░░░░░░   42.74 %
-Bash         1 hr 36 mins          ███████▒░░░░░░░░░░░░░░░░░   28.98 %
-Other        1 hr 26 mins          ██████▒░░░░░░░░░░░░░░░░░░   25.83 %
-JSON         6 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.94 %
-Markdown     1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 %
+TypeScript   38 mins               ████████████████████▒░░░░   81.96 %
+JSON         5 mins                ██▓░░░░░░░░░░░░░░░░░░░░░░   11.09 %
+Markdown     1 min                 █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 %
+Bash         1 min                 ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.16 %
+Other        0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 %
 ```
 
 <!--END_SECTION:waka-->
